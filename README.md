@@ -1,2 +1,5 @@
 # wave-base
-Lightweight WebAssembly utilities and helpers (wave-base)
+
+Lightweight `WebAssembly` utilities maintained by @ilhamramadhani87.
+
+- Focus: Backend glue for design teams.
